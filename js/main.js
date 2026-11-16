@@ -3,11 +3,11 @@
    ► Lo único que normalmente tienes que editar está en CONFIG.
    ===================================================================== */
 const CONFIG = {
-  version: "1.9.3",
+  version: "1.9.4",
   canal: "beta educativa",
 
   // URL del ZIP de la versión beta educativa.
-  descargaWindows: "https://github.com/css40/download-vsmoon/releases/download/V1.9.3/Vsmoon-v1.9.3.zip",
+  descargaWindows: "https://github.com/css40/download-vsmoon/releases/download/V1.9.4/Vsmoon-V1.9.4.zip",
 
   // Tus datos (déjalos vacíos "" para ocultar el botón)
   dev: {

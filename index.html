@@ -4,23 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>vsMOON · el editor con Mr. Pixel para estudiantes</title>
-  <meta name="description" content="vsMOON es un editor de código hecho por un estudiante, para estudiantes. Con Mr. Pixel como compañero, racha de estudio, pomodoro, niveles y logros. Versión 1.9.1 beta educativa.">
+  <meta name="description" content="vsMOON 1.9.4: editor de código con paneles personalizables, soporte para JSON y nuevos lenguajes, pestañas integradas mejoradas y más opciones de diseño.">
   <meta name="theme-color" content="#1c1d21">
 
   <!-- ===== IMAGEN PARA COMPARTIR (WhatsApp, Discord, Telegram, Facebook, X) ===== -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vsMOON">
   <meta property="og:locale" content="es_ES">
-  <meta property="og:title" content="vsMOON 1.9.1 beta · el editor con Mr. Pixel para estudiantes">
-  <meta property="og:description" content="Un editor de código hecho por un estudiante, para estudiantes. Errores en español, racha de estudio, pomodoro, niveles y logros.">
+  <meta property="og:title" content="vsMOON 1.9.4 · editor de código personalizable">
+  <meta property="og:description" content="Descubre las novedades de vsMOON 1.9.4: soporte para JSON y nuevos lenguajes, paneles reorganizables y mejoras en la gestión de archivos.">
   <meta property="og:url" content="https://css40.github.io/download-vsmoon/">
   <meta property="og:image" content="https://css40.github.io/download-vsmoon/img/compartir.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Mr. Pixel y el nombre vsMOON, versión 1.9.1 beta educativa">
+  <meta property="og:image:alt" content="Mr. Pixel y el nombre vsMOON, versión 1.9.4">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="vsMOON 1.9.1 beta · el editor con Mr. Pixel para estudiantes">
-  <meta name="twitter:description" content="Un editor de código hecho por un estudiante, para estudiantes.">
+  <meta name="twitter:title" content="vsMOON 1.9.4 · editor de código personalizable">
+  <meta name="twitter:description" content="Soporte para JSON y nuevos lenguajes, paneles reorganizables y mejoras en la gestión de archivos.">
   <meta name="twitter:image" content="https://css40.github.io/download-vsmoon/img/compartir.png">
   <link rel="icon" type="image/png" href="img/proyectos/vsmoon-android/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -45,7 +45,7 @@
       <a href="#novedades">Novedades</a>
       <a href="#dev">Desarrollador</a>
       <a href="proyectos.html">Proyectos</a>
-      <a class="btn btn--mini" href="https://github.com/css40/download-vsmoon/releases/download/V1.9.3/Vsmoon-v1.9.3.zip" download="Vsmoon-v1.9.3.zip">Descargar</a>
+      <a class="btn btn--mini" href="https://github.com/css40/download-vsmoon/releases/download/V1.9.4/Vsmoon-V1.9.4.zip" download="Vsmoon-V1.9.4.zip">Descargar</a>
     </nav>
   </header>
 
@@ -54,14 +54,14 @@
     <section class="hero" id="inicio">
       <div class="wrap hero__grid">
         <div class="hero__texto">
-          <p class="chip chip--version"><span class="punto"></span> Versión <span data-version>1.9.1</span> · <span data-canal>beta educativa</span></p>
+          <p class="chip chip--version"><span class="punto"></span> Versión <span data-version>1.9.4</span> · <span data-canal>beta educativa</span></p>
           <h1>Programar se siente mejor con <span class="resalta">VsMoon</span> al lado.</h1>
           <p class="hero__sub">vsMOON es un editor de código hecho <strong>por un estudiante, para estudiantes</strong>. Te explica los errores en español, celebra cuando todo compila y te ayuda a estudiar todos los días.</p>
 
           <div class="hero__cta" id="descargar">
-            <a class="btn btn--grande" href="https://github.com/css40/download-vsmoon/releases/download/V1.9.3/Vsmoon-v1.9.3.zip" data-descarga-windows download="Vsmoon-v1.9.3.zip">
+            <a class="btn btn--grande" href="https://github.com/css40/download-vsmoon/releases/download/V1.9.4/Vsmoon-V1.9.4.zip" data-descarga-windows download="Vsmoon-V1.9.4.zip">
               <span class="btn__icono">⬇</span>
-              <span class="btn__txt"><b>Descargar para Windows</b><small>v<span data-version>1.9.1</span> beta educativa</small></span>
+              <span class="btn__txt"><b>Descargar para Windows</b><small>v<span data-version>1.9.4</span> beta educativa</small></span>
             </a>
             <button class="btn btn--grande btn--apagado" type="button" id="btnLinux" aria-disabled="true">
               <span class="btn__icono">🐧</span>
@@ -72,7 +72,7 @@
           <!-- REQUISITOS DEL SISTEMA (los valores se editan en js/extras.js) -->
           <ul class="requisitos" aria-label="Requisitos del sistema">
             <li><span aria-hidden="true">🪟</span><div><b>Sistema</b><small data-req="sistema">Windows 10 u 11</small></div></li>
-            <li><span aria-hidden="true">📦</span><div><b>Instalador</b><small data-req="tamano">89,6 MB</small></div></li>
+            <li><span aria-hidden="true">📦</span><div><b>Instalador</b><small data-req="tamano">84,2 MB</small></div></li>
             <li><span aria-hidden="true">💾</span><div><b>En disco</b><small data-req="espacio">212,3 MB</small></div></li>
           </ul>
 
@@ -392,28 +392,28 @@
           <article class="cambios reveal">
             <header class="cambios__cab">
               <h3>Registro de cambios</h3>
-              <span class="version-tag">v<span data-version>1.9.1</span> <span data-canal>beta educativa</span></span>
+              <span class="version-tag">v<span data-version>1.9.4</span> <span data-canal>beta educativa</span></span>
             </header>
             <p class="cambios__fecha" data-fecha-version hidden></p>
 
             <div class="cambios__grupo">
               <h4><span class="tag tag--nuevo">Nuevo</span></h4>
               <ul>
-                <li>Ventana de estudio en horizontal: pomodoro, racha, estadísticas y logros a la vista, sin hacer scroll.</li>
-                <li>Logros en una rejilla compacta, con barra de avance en cada insignia.</li>
-                <li>Resumen de ejecuciones: cuántas corriste y qué porcentaje salió sin errores.</li>
+                <li>Compatibilidad para leer archivos JSON y soporte para nuevos lenguajes de programación.</li>
+                <li>Paneles reorganizables para que puedas adaptar el espacio de trabajo a tu gusto.</li>
+                <li>Arrastra archivos desde fuera del editor y renómbralos directamente desde la aplicación.</li>
               </ul>
             </div>
             <div class="cambios__grupo">
               <h4><span class="tag tag--mejora">Mejorado</span></h4>
               <ul>
-                <li>La ventana de estudio tiene colores por sección, tarjetas más claras y un anillo de pomodoro con más detalle.</li>
+                <li>Diseño de ventanas renovado, pestañas integradas mejoradas y nuevas opciones de personalización.</li>
               </ul>
             </div>
             <div class="cambios__grupo">
               <h4><span class="tag tag--fix">Corregido</span></h4>
               <ul>
-                <li>La ventana de estudio ya no se pone lenta con el pomodoro en marcha: las estadísticas se leen en segundo plano.</li>
+                <li>Corregidos errores que aparecían al cambiar de tema y al crear archivos.</li>
               </ul>
             </div>
           </article>
@@ -452,8 +452,8 @@
         </figure>
         <div>
           <h2>¿Listo para estudiar con Mr. Pixel?</h2>
-          <p>Descarga vsMOON <span data-version>1.9.1</span> <span data-canal>beta educativa</span> y empieza tu racha hoy.</p>
-          <a class="btn btn--grande" href="https://github.com/css40/download-vsmoon/releases/download/V1.9.3/Vsmoon-v1.9.3.zip" data-descarga-windows download="Vsmoon-v1.9.3.zip">
+          <p>Descarga vsMOON <span data-version>1.9.4</span> <span data-canal>beta educativa</span> y descubre sus nuevas opciones de personalización.</p>
+          <a class="btn btn--grande" href="https://github.com/css40/download-vsmoon/releases/download/V1.9.4/Vsmoon-V1.9.4.zip" data-descarga-windows download="Vsmoon-V1.9.4.zip">
             <span class="btn__icono">⬇</span>
             <span class="btn__txt"><b>Descargar para Windows</b><small>Linux: próximamente</small></span>
           </a>
@@ -526,7 +526,7 @@
                  data-pose="Busto de Mr. Pixel (cara y hombros) mirando al frente, sonriendo. Cuadrada 300×300, fondo transparente.">
           </figure>
           <div class="cara__datos"><strong>MR. PIXEL</strong><span>Compañero de estudio</span></div>
-          <div class="cara__pie"><small>v<span data-version>1.9.1</span> · educativa</small><span class="codigo"></span></div>
+          <div class="cara__pie"><small>v<span data-version>1.9.4</span> · educativa</small><span class="codigo"></span></div>
         </div>
 
         <!-- CARA 2 · desarrollador -->
@@ -551,7 +551,7 @@
     <div class="wrap pie__grid">
       <div>
         <p class="logo__txt">vs<b>MOON</b></p>
-        <p class="pie__peq">Versión <span data-version>1.9.1</span> · <span data-canal>beta educativa</span></p>
+        <p class="pie__peq">Versión <span data-version>1.9.4</span> · <span data-canal>beta educativa</span></p>
         <p class="pie__peq">Tu entorno, tu universo, tu código.</p>
       </div>
       <!-- IMAGEN 11 -->
@@ -560,7 +560,7 @@
              data-pose="Mr. Pixel asomándose desde el borde inferior, despidiéndose con la mano. Solo cabeza y brazo. (300×200, fondo transparente)">
       </figure>
       <div class="pie__links">
-        <a href="https://github.com/css40/download-vsmoon/releases/download/V1.9.3/Vsmoon-v1.9.3.zip" download="Vsmoon-v1.9.3.zip">Descargar</a>
+        <a href="https://github.com/css40/download-vsmoon/releases/download/V1.9.4/Vsmoon-V1.9.4.zip" download="Vsmoon-V1.9.4.zip">Descargar</a>
         <a href="#instalacion">Instalación</a>
         <a href="#dev">Desarrollador</a>
       </div>

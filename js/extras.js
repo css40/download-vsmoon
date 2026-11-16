@@ -7,7 +7,7 @@ const EXTRAS = {
   // Si dejas un valor vacío "", esa casilla se oculta.
   requisitos: {
     sistema: "Windows 10 u 11",
-    tamano: "89,6 MB",       // ← pon aquí lo que pesa tu instalador, ej: "48 MB"
+    tamano: "84,2 MB",       // ← pon aquí lo que pesa tu instalador, ej: "48 MB"
     espacio: "212,3 MB"       // ← y el espacio que ocupa ya instalado, ej: "120 MB"
   },
 
