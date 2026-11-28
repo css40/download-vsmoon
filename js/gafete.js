@@ -1,5 +1,5 @@
 /* =====================================================================
-   vsMOON · gafete colgado (física de cuerda)
+   vmoon · gafete colgado (física de cuerda)
    - Arrástralo: la cuerda se estira como elástico y NUNCA se rompe.
    - Suéltalo: vuelve a su sitio balanceándose y da la vuelta a la otra cara.
    - Un clic (sin arrastrar) también lo gira.
@@ -24,7 +24,7 @@
   const RIGIDEZ_ARRASTRE = 0.1;// cuerda "elástica" mientras la estiras
   const ESTIRA_MAX = 2.7;      // hasta cuántas veces su largo se puede estirar (nunca se rompe)
   const MEDIA_ANCHO = 75;      // mitad del ancho de la tarjeta en CSS (150px)
-  const COLOR_CUERDA = "#8d9dca";
+  const COLOR_CUERDA = document.documentElement.classList.contains("navidad") ? "#e0706d" : "#8d9dca";
   const COLOR_BORDE = "#0f1012";
 
   const mini = matchMedia("(max-width: 899px)");

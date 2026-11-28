@@ -1,5 +1,5 @@
 /* =====================================================================
-   vsMOON · extras: requisitos, fecha del registro de cambios y hoja de ruta
+   vmoon · extras: requisitos, fecha del registro de cambios y hoja de ruta
    ► Lo único que normalmente tienes que editar está en EXTRAS.
    ===================================================================== */
 const EXTRAS = {
@@ -7,8 +7,8 @@ const EXTRAS = {
   // Si dejas un valor vacío "", esa casilla se oculta.
   requisitos: {
     sistema: "Windows 10 u 11",
-    tamano: "84,2 MB",       // ← pon aquí lo que pesa tu instalador, ej: "48 MB"
-    espacio: "212,3 MB"       // ← y el espacio que ocupa ya instalado, ej: "120 MB"
+    tamano: "92,0 MB",       // ← pon aquí lo que pesa tu instalador, ej: "48 MB"
+    espacio: "116,9 MB"       // ← y el espacio que ocupa ya instalado, ej: "120 MB"
   },
 
   // Fecha de lanzamiento de esta versión (se muestra bajo "Registro de cambios"). Vacío = no se muestra.

@@ -1,0 +1,135 @@
+/* =====================================================================
+   vmoon · modo navideño
+   Se activa solo con la clase "navidad" en <html> (la pone js/navidad.js
+   dentro de las fechas que configures). Sin esa clase, la web queda igual.
+   Cambia los colores aquí abajo y cambia toda la Navidad.
+   ===================================================================== */
+
+/* ---------- botón para quitar / poner la Navidad (siempre disponible en temporada) ---------- */
+.nv-toggle {
+  margin-left: auto;
+  width: 44px; height: 44px;
+  display: grid; place-items: center;
+  font-size: 20px; line-height: 1;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, .2);
+  background: rgba(255, 255, 255, .06);
+  cursor: pointer;
+  transition: border-color .2s, background .2s, opacity .2s;
+}
+.nv-toggle + .rl-lanzador { margin-left: .6rem; }
+.nv-toggle:hover { border-color: #f0c75e; background: rgba(240, 199, 94, .1); }
+.nv-toggle:focus-visible { outline: 3px solid #f0c75e; outline-offset: 3px; }
+.nv-toggle:not(.is-on) { opacity: .6; filter: grayscale(1); }
+
+/* ---------- colores de la web: el acento pasa de azul a rojo suave ---------- */
+html.navidad {
+  --azul: #e0706d;
+  --rl-fondo: rgba(8, 20, 15, .88);
+  --rl-seg-a: #1d4a3a;   /* verde pino */
+  --rl-seg-b: #7c1f2c;   /* rojo vino  */
+  --rl-linea: #0f1012;
+}
+html.navidad .btn:not(.btn--apagado):not(.btn--fantasma):hover { background: #ea8a87; }
+html.navidad .resalta { text-decoration-color: rgba(224, 112, 109, .45); }
+html.navidad .proy[data-color="azul"],
+html.navidad .pi--azul { --c: #8d9dca; }
+
+/* ---------- nieve que cae (canvas creado por navidad.js) ---------- */
+.nv-nieve {
+  position: fixed; inset: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: 60;          /* encima del menú (50) y debajo del visor (90) y de la ruleta */
+}
+
+/* ---------- guirnalda colgando de la barra de arriba ---------- */
+.nv-guirnalda {
+  position: absolute; left: 0; right: 0; top: calc(100% + 2px);
+  height: 18px;
+  pointer-events: none;
+  background: linear-gradient(#0f1012, #0f1012) 0 2px / 100% 2px no-repeat;
+}
+.nv-guirnalda::before,
+.nv-guirnalda::after {
+  content: ""; position: absolute; inset: 0;
+  background-repeat: repeat-x;
+  animation: nv-parpadeo 1.6s steps(1, end) infinite;
+}
+.nv-guirnalda::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='18' shape-rendering='crispEdges'%3E%3Crect x='7' y='2' width='2' height='1' fill='%230f1012'/%3E%3Crect x='6' y='3' width='4' height='3' fill='%230f1012'/%3E%3Crect x='4' y='6' width='8' height='10' fill='%23e0706d' stroke='%230f1012' stroke-width='1'/%3E%3Crect x='6' y='8' width='2' height='3' fill='%23ffffff' fill-opacity='.55'/%3E%3Crect x='39' y='2' width='2' height='1' fill='%230f1012'/%3E%3Crect x='38' y='3' width='4' height='3' fill='%230f1012'/%3E%3Crect x='36' y='6' width='8' height='10' fill='%237fc08f' stroke='%230f1012' stroke-width='1'/%3E%3Crect x='38' y='8' width='2' height='3' fill='%23ffffff' fill-opacity='.55'/%3E%3Crect x='71' y='2' width='2' height='1' fill='%230f1012'/%3E%3Crect x='70' y='3' width='4' height='3' fill='%230f1012'/%3E%3Crect x='68' y='6' width='8' height='10' fill='%23f0c75e' stroke='%230f1012' stroke-width='1'/%3E%3Crect x='70' y='8' width='2' height='3' fill='%23ffffff' fill-opacity='.55'/%3E%3C/svg%3E"); }
+.nv-guirnalda::after  { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='18' shape-rendering='crispEdges'%3E%3Crect x='23' y='2' width='2' height='1' fill='%230f1012'/%3E%3Crect x='22' y='3' width='4' height='3' fill='%230f1012'/%3E%3Crect x='20' y='6' width='8' height='10' fill='%23f0c75e' stroke='%230f1012' stroke-width='1'/%3E%3Crect x='22' y='8' width='2' height='3' fill='%23ffffff' fill-opacity='.55'/%3E%3Crect x='55' y='2' width='2' height='1' fill='%230f1012'/%3E%3Crect x='54' y='3' width='4' height='3' fill='%230f1012'/%3E%3Crect x='52' y='6' width='8' height='10' fill='%23e0706d' stroke='%230f1012' stroke-width='1'/%3E%3Crect x='54' y='8' width='2' height='3' fill='%23ffffff' fill-opacity='.55'/%3E%3Crect x='87' y='2' width='2' height='1' fill='%230f1012'/%3E%3Crect x='86' y='3' width='4' height='3' fill='%230f1012'/%3E%3Crect x='84' y='6' width='8' height='10' fill='%237fc08f' stroke='%230f1012' stroke-width='1'/%3E%3Crect x='86' y='8' width='2' height='3' fill='%23ffffff' fill-opacity='.55'/%3E%3C/svg%3E"); animation-delay: -.8s; }
+@keyframes nv-parpadeo { 0% { opacity: 1; } 50% { opacity: .25; } }
+
+/* ---------- gorro de Santa en el logo ---------- */
+html.navidad .logo { position: relative; }
+.nv-gorro {
+  position: absolute; left: -8px; top: -13px;
+  width: 26px;
+  pointer-events: none;
+  transform: rotate(-14deg);
+  transform-origin: 80% 100%;
+}
+.nv-gorro svg { display: block; width: 100%; height: auto; }
+
+/* ---------- etiqueta junto a la versión ---------- */
+html.navidad .nv-chip { margin-left: 8px; background: #35191f; border-color: #8a2a35; }
+
+/* ---------- nieve acumulada sobre el pie de página ---------- */
+html.navidad .pie::before {
+  content: ""; position: absolute; left: 0; right: 0; top: -13px; height: 14px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='14' shape-rendering='crispEdges'%3E%3Crect x='0' y='10' width='72' height='4' fill='%23f4f7fb'/%3E%3Crect x='6' y='6' width='16' height='4' fill='%23f4f7fb'/%3E%3Crect x='11' y='3' width='6' height='3' fill='%23f4f7fb'/%3E%3Crect x='32' y='7' width='20' height='3' fill='%23f4f7fb'/%3E%3Crect x='38' y='4' width='8' height='3' fill='%23f4f7fb'/%3E%3Crect x='56' y='8' width='10' height='2' fill='%23f4f7fb'/%3E%3Crect x='0' y='13' width='72' height='1' fill='%23cdd6e4'/%3E%3C/svg%3E") repeat-x left bottom;
+  pointer-events: none;
+}
+
+/* ---------- ruleta navideña ---------- */
+html.navidad .rl .rl-bisel { fill: #0e1f18; stroke: #2f5e4b; }
+html.navidad .rl .rl-marcas { stroke: transparent; }
+html.navidad .rl .rl-seg path { stroke: #0f1012; }
+html.navidad .rl .rl-seg:nth-child(odd) path { fill: var(--rl-seg-a); }
+html.navidad .rl .rl-seg:nth-child(even) path { fill: var(--rl-seg-b); }
+html.navidad .rl .rl-seg:nth-child(odd):hover path { fill: #2a6650; }
+html.navidad .rl .rl-seg:nth-child(even):hover path { fill: #a02c3d; }
+html.navidad .rl .rl-seg.rl-seg--desc path { fill: #f3f6fb; stroke: #b9c4d6; }
+html.navidad .rl .rl-seg.rl-seg--desc:hover path { fill: #ffffff; }
+html.navidad .rl .rl-seg.rl-seg--desc .rl-lbl { fill: #a82434; }
+html.navidad .rl .rl-seg.is-active path { fill: #f2c14e; stroke: #fff6d6; stroke-width: 1.5; }
+html.navidad .rl .rl-seg.is-active .rl-lbl { fill: #1c1d21; }
+html.navidad .rl .rl-seg.rl-seg--desc.is-active path { fill: #f2c14e; stroke: #fff6d6; }
+
+.nv-luz { animation: nv-brilla 1.6s steps(1, end) infinite; }
+@keyframes nv-brilla { 0% { opacity: 1; } 50% { opacity: .3; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .nv-guirnalda::before,
+  .nv-guirnalda::after,
+  .nv-luz { animation: none; }
+}
+
+/* ---------- árbol de Navidad con regalos (de pie sobre la nieve del pie de página) ---------- */
+.nv-rincon {
+  display: flex; justify-content: center; align-items: flex-end;
+  padding: 44px 20px 0;
+}
+.nv-arbol {
+  display: block;
+  width: clamp(170px, 24vw, 250px);
+  margin: 0 0 10px; padding: 0;
+  background: none; border: 0;
+  cursor: pointer;
+}
+.nv-arbol svg { display: block; width: 100%; height: auto; transition: transform .2s; }
+.nv-arbol:hover svg { transform: translateY(-3px); }
+.nv-arbol:focus-visible { outline: 3px solid #f0c75e; outline-offset: 4px; }
+
+/* ---------- contador de visitantes (pie de página, todo el año) ---------- */
+.pie .nv-contador {
+  display: inline-flex; align-items: center; gap: 6px;
+  margin: 12px 0 0; padding: 5px 10px;
+  border: 2px solid var(--borde); border-radius: 6px;
+  background: var(--panel); color: var(--texto);
+  font-size: 14px; font-weight: 700;
+}
+.pie .nv-contador b { font: 11px/1 var(--pixel); color: var(--oro); }
+
+/* gorro en la foto del desarrollador: ajusta left / top / width para moverlo o cambiarle el tamaño */
+.nv-gorro--dev { left: -14px; top: -34px; width: 84px; transform-origin: 80% 100%; }

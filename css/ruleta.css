@@ -1,0 +1,175 @@
+/* ==========================================================================
+   vmoon · ruleta de navegación
+   Cambia los colores aquí arriba y toda la ruleta los toma.
+   ========================================================================== */
+:root {
+  --rl-fondo: rgba(14, 15, 19, .86);
+  --rl-seg-a: #262932;
+  --rl-seg-b: #2e313c;
+  --rl-linea: #3d4150;
+  --rl-acento: #6c58f0;      /* gajo seleccionado */
+  --rl-sol: #ffd24a;         /* flecha y gajo Descargar */
+  --rl-luna: #eceaff;        /* centro con crateres */
+  --rl-crater: #d2cfe9;
+  --rl-texto: #f2f2f7;
+  --rl-suave: #a3a6b8;
+  --rl-tinta: #1c1d21;
+}
+
+/* La barra de enlaces original sigue en el HTML (la ruleta la lee), pero no se ve */
+.nav__toggle,
+.nav__links { display: none !important; }
+
+/* ---------- Botón que abre la ruleta (va en la barra de arriba) ---------- */
+.rl-lanzador {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  height: 44px;
+  padding: 0 1.1rem 0 .55rem;
+  border-radius: 999px;
+  border: 1.5px solid rgba(255, 255, 255, .2);
+  background: rgba(255, 255, 255, .06);
+  color: var(--rl-texto);
+  font: 800 .95rem/1 'Nunito', system-ui, sans-serif;
+  cursor: pointer;
+  transition: border-color .2s, background .2s;
+}
+.rl-lanzador:hover { border-color: var(--rl-sol); background: rgba(255, 210, 74, .1); }
+.rl-lanzador:focus-visible { outline: 3px solid var(--rl-sol); outline-offset: 3px; }
+.rl-lanzador svg { width: 30px; height: 30px; transition: transform .7s cubic-bezier(.2, .8, .2, 1); }
+.rl-lanzador:hover svg { transform: rotate(135deg); }
+
+/* ---------- Pantalla de la ruleta ---------- */
+.rl {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+  padding: 1rem;
+  background: var(--rl-fondo);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .25s ease, visibility 0s linear .25s;
+  font-family: 'Nunito', system-ui, sans-serif;
+}
+.rl.is-open {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity .25s ease, visibility 0s;
+}
+
+.rl__cerrar {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, .22);
+  background: rgba(255, 255, 255, .06);
+  color: var(--rl-texto);
+  cursor: pointer;
+  transition: border-color .2s, background .2s;
+}
+.rl__cerrar:hover { border-color: var(--rl-sol); background: rgba(255, 210, 74, .1); }
+.rl__cerrar:focus-visible,
+.rl__girar:focus-visible { outline: 3px solid var(--rl-sol); outline-offset: 3px; }
+.rl__cerrar svg { width: 18px; height: 18px; }
+
+.rl__escena {
+  width: min(94vw, calc((100vh - 170px) * 520 / 540), 560px);
+  width: min(94vw, calc((100svh - 170px) * 520 / 540), 560px);
+  aspect-ratio: 520 / 540;
+}
+.rl__escena:focus-visible { outline: 3px solid var(--rl-sol); outline-offset: 6px; border-radius: 50%; }
+
+.rl__giro { width: 100%; height: 100%; }
+.rl.is-open .rl__giro { animation: rl-entra .45s cubic-bezier(.2, .9, .25, 1) both; }
+@keyframes rl-entra {
+  from { opacity: 0; transform: scale(.7); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+.rl__svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.rl__svg.is-arrastrando { cursor: grabbing; }
+
+/* ---------- Dibujo ---------- */
+.rl .rl-bisel { fill: #15161b; stroke: var(--rl-linea); stroke-width: 1.5; }
+.rl .rl-marcas { fill: none; stroke: #5b6074; stroke-width: 9; }
+
+.rl .rl-seg path { fill: var(--rl-seg-a); stroke: var(--rl-linea); stroke-width: 1; transition: fill .2s; }
+.rl .rl-seg:nth-child(even) path { fill: var(--rl-seg-b); }
+.rl .rl-seg.rl-seg--desc path { fill: var(--rl-sol); stroke: #c79a12; }
+.rl .rl-seg:hover path { fill: #3a3e4d; }
+.rl .rl-seg.rl-seg--desc:hover path { fill: #ffdf7a; }
+.rl .rl-seg.is-active path { fill: var(--rl-acento); stroke: #a99dff; stroke-width: 1.5; }
+.rl .rl-seg.rl-seg--desc.is-active path { fill: #ffe58f; stroke: #fff; }
+
+.rl .rl-lbl {
+  fill: #d9dbe8;
+  font: 800 15px 'Nunito', system-ui, sans-serif;
+  letter-spacing: .02em;
+  pointer-events: none;
+}
+.rl .rl-ico { font-size: 28px; pointer-events: none; }
+.rl .rl-seg.is-active .rl-lbl { fill: #fff; }
+.rl .rl-seg.rl-seg--desc .rl-lbl,
+.rl .rl-seg.rl-seg--desc.is-active .rl-lbl { fill: var(--rl-tinta); }
+
+.rl .rl-hub { cursor: pointer; transform-box: fill-box; transform-origin: center; transition: transform .15s; }
+.rl .rl-hub:hover { transform: scale(1.06); }
+.rl .rl-hub .luna { fill: var(--rl-luna); stroke: #fff; stroke-width: 2; }
+.rl .rl-hub .crater { fill: var(--rl-crater); }
+.rl .rl-hub text { fill: var(--rl-tinta); font: 400 13px 'Press Start 2P', monospace; pointer-events: none; }
+
+.rl .rl-puntero { fill: var(--rl-sol); stroke: var(--rl-tinta); stroke-width: 3; stroke-linejoin: round; transform-box: fill-box; transform-origin: 50% 0; }
+
+/* ---------- Pie ---------- */
+.rl__pie { display: flex; flex-direction: column; align-items: center; gap: .35rem; text-align: center; }
+.rl__nombre { margin: 0; color: var(--rl-texto); font-weight: 900; font-size: clamp(1.4rem, 4vw, 2rem); line-height: 1.1; }
+.rl__ayuda { margin: 0; color: var(--rl-suave); font-size: .875rem; }
+.rl__girar {
+  margin-top: .25rem;
+  height: 40px;
+  padding: 0 1.2rem;
+  border-radius: 999px;
+  border: 1.5px solid rgba(255, 255, 255, .25);
+  background: transparent;
+  color: var(--rl-texto);
+  font: 800 .9rem/1 'Nunito', system-ui, sans-serif;
+  cursor: pointer;
+  transition: border-color .2s, background .2s;
+}
+.rl__girar:hover { border-color: var(--rl-sol); background: rgba(255, 210, 74, .1); }
+
+@media (prefers-reduced-motion: reduce) {
+  .rl,
+  .rl.is-open { transition: none; }
+  .rl.is-open .rl__giro { animation: none; }
+  .rl-lanzador svg,
+  .rl .rl-hub,
+  .rl .rl-seg path { transition: none; }
+}
+
+@media (max-width: 520px) {
+  .rl-lanzador span { display: none; }
+  .rl-lanzador { padding: 0 .55rem; }
+}

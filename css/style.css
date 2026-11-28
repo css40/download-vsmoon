@@ -1,5 +1,5 @@
 /* =====================================================================
-   vsMOON · web de descarga
+   vmoon · web de descarga
    Estilo plano: colores apagados, bordes sólidos y sombras duras (sin degradados ni brillos).
    Cambia los colores aquí arriba y cambia toda la web.
    ===================================================================== */
@@ -246,7 +246,7 @@ p { margin: 0 0 1em; }
 
 /* ---------- instalación ---------- */
 .pasos { display: grid; grid-template-columns: 300px 1fr; gap: 34px; align-items: start; }
-.pasos__lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; counter-reset: p; position: relative; }
+.pasos__lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; counter-reset: p -1; position: relative; }
 .pasos__lista li { counter-increment: p; }
 .pasos__lista button {
   width: 100%; display: flex; align-items: center; gap: 14px; padding: 10px 12px; border-radius: 8px; text-align: left;
@@ -337,7 +337,7 @@ main, .pie { position: relative; z-index: 1; }
   .nav__links a { padding: 12px 4px; }
   .nav__links .btn { justify-content: center; margin-top: 8px; }
   .pasos { grid-template-columns: minmax(0, 1fr); }
-  .pasos__lista { min-width: 0; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; padding: 2px 2px 8px; }
+  .pasos__lista { min-width: 0; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 6px; padding: 2px 2px 8px; }
   .pasos__escena { min-width: 0; }
   .pasos__lista button { min-width: 0; padding: 2px; justify-content: center; }
   .pasos__lista button::before { width: 26px; height: 26px; }

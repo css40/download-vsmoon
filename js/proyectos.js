@@ -1,5 +1,5 @@
 /* =====================================================================
-   vsMOON · página de proyectos
+   vmoon · página de proyectos
    - Frases de Mr. Pixel para esta página
    - Visor de capturas (clic en una captura para verla grande, ← → y Esc)
    ===================================================================== */
@@ -9,7 +9,7 @@ window.FRASES_PIXEL_PAGINA = [
   "¡Bienvenido al taller! 🛠️",
   "Dungeon Night ya huele a aventura ⚔️",
   "Studio Sun: dibuja y edita en un solo lugar 🎨",
-  "vsMOON en tu bolsillo: beta de Android 📱",
+  "vmoon en tu bolsillo: beta de Android 📱",
   "En My Pixel Web podremos conversar 💬",
   "Todo esto nace bajo PixelBlade ✨"
 ];

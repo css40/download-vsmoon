@@ -3,38 +3,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>vsMOON · el editor con Mr. Pixel para estudiantes</title>
-  <meta name="description" content="vsMOON 1.9.4: editor de código con paneles personalizables, soporte para JSON y nuevos lenguajes, pestañas integradas mejoradas y más opciones de diseño.">
+  <title>vmoon · el editor con Mr. Pixel para estudiantes</title>
+  <meta name="description" content="vmoon 1.9.5: editor de código con paneles personalizables, soporte para JSON y nuevos lenguajes, pestañas integradas mejoradas y más opciones de diseño.">
   <meta name="theme-color" content="#1c1d21">
 
   <!-- ===== IMAGEN PARA COMPARTIR (WhatsApp, Discord, Telegram, Facebook, X) ===== -->
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="vsMOON">
+  <meta property="og:site_name" content="vmoon">
   <meta property="og:locale" content="es_ES">
-  <meta property="og:title" content="vsMOON 1.9.4 · editor de código personalizable">
-  <meta property="og:description" content="Descubre las novedades de vsMOON 1.9.4: soporte para JSON y nuevos lenguajes, paneles reorganizables y mejoras en la gestión de archivos.">
-  <meta property="og:url" content="https://css40.github.io/download-vsmoon/">
-  <meta property="og:image" content="https://css40.github.io/download-vsmoon/img/compartir.png">
+  <meta property="og:title" content="vmoon 1.9.5 · editor de código personalizable">
+  <meta property="og:description" content="Descubre las novedades de vmoon 1.9.5: soporte para JSON y nuevos lenguajes, paneles reorganizables y mejoras en la gestión de archivos.">
+  <meta property="og:url" content="https://css40.github.io/download-vmoon/">
+  <meta property="og:image" content="https://css40.github.io/download-vmoon/img/compartir.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Mr. Pixel y el nombre vsMOON, versión 1.9.4">
+  <meta property="og:image:alt" content="Mr. Pixel y el nombre vmoon, versión 1.9.5">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="vsMOON 1.9.4 · editor de código personalizable">
+  <meta name="twitter:title" content="vmoon 1.9.5 · editor de código personalizable">
   <meta name="twitter:description" content="Soporte para JSON y nuevos lenguajes, paneles reorganizables y mejoras en la gestión de archivos.">
-  <meta name="twitter:image" content="https://css40.github.io/download-vsmoon/img/compartir.png">
-  <link rel="icon" type="image/png" href="img/proyectos/vsmoon-android/logo.png">
+  <meta name="twitter:image" content="https://css40.github.io/download-vmoon/img/compartir.png">
+  <link rel="icon" type="image/png" href="img/proyectos/vmoon-android/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/extras.css">
+  <link rel="stylesheet" href="css/ruleta.css">
+  <link rel="stylesheet" href="css/navidad.css">
+  <script src="js/navidad.js"></script>
 </head>
 <body>
   <!-- ============================================================ NAV -->
   <header class="nav" id="nav">
-    <a class="logo" href="#inicio" aria-label="vsMOON, inicio">
-      <img class="logo__img" src="img/proyectos/vsmoon-android/logo.png" alt="" width="30" height="30" data-opcional>
-      <span class="logo__txt">vs<b>MOON</b></span>
+    <a class="logo" href="#inicio" aria-label="vmoon, inicio">
+      <img class="logo__img" src="img/proyectos/vmoon-android/logo.png" alt="" width="30" height="30" data-opcional>
+      <span class="logo__txt">v<b>moon</b></span>
     </a>
     <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
     <nav class="nav__links" id="navLinks">
@@ -45,8 +48,12 @@
       <a href="#novedades">Novedades</a>
       <a href="#dev">Desarrollador</a>
       <a href="proyectos.html">Proyectos</a>
-      <a class="btn btn--mini" href="https://github.com/css40/download-vsmoon/releases/download/V1.9.4/Vsmoon-V1.9.4.zip" download="Vsmoon-V1.9.4.zip">Descargar</a>
+      <a class="btn btn--mini" href="https://github.com/css40/download-vsmoon/releases/download/V1.9.5/Vmoon-V1.9.5.zip" download="Vmoon-V1.9.5.zip">Descargar</a>
     </nav>
+    <button class="rl-lanzador" id="rlLanzador" type="button" aria-haspopup="dialog" aria-controls="rlOverlay" aria-expanded="false">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 4v6M16 22v6M4 16h6M22 16h6M7.5 7.5l4.2 4.2M20.3 20.3l4.2 4.2M24.5 7.5l-4.2 4.2M11.7 20.3l-4.2 4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/><circle cx="16" cy="16" r="3" fill="#ffd24a"/></svg>
+      <span>Menú</span>
+    </button>
   </header>
 
   <main>
@@ -54,14 +61,14 @@
     <section class="hero" id="inicio">
       <div class="wrap hero__grid">
         <div class="hero__texto">
-          <p class="chip chip--version"><span class="punto"></span> Versión <span data-version>1.9.4</span> · <span data-canal>beta educativa</span></p>
-          <h1>Programar se siente mejor con <span class="resalta">VsMoon</span> al lado.</h1>
-          <p class="hero__sub">vsMOON es un editor de código hecho <strong>por un estudiante, para estudiantes</strong>. Te explica los errores en español, celebra cuando todo compila y te ayuda a estudiar todos los días.</p>
+          <p class="chip chip--version"><span class="punto"></span> Versión <span data-version>1.9.5</span> · <span data-canal>beta educativa</span></p>
+          <h1>Programar se siente mejor con <span class="resalta">vmoon</span> al lado.</h1>
+          <p class="hero__sub">vmoon es un editor de código hecho <strong>por un estudiante, para estudiantes</strong>. Te explica los errores en español, celebra cuando todo compila y te ayuda a estudiar todos los días.</p>
 
           <div class="hero__cta" id="descargar">
-            <a class="btn btn--grande" href="https://github.com/css40/download-vsmoon/releases/download/V1.9.4/Vsmoon-V1.9.4.zip" data-descarga-windows download="Vsmoon-V1.9.4.zip">
+            <a class="btn btn--grande" href="https://github.com/css40/download-vsmoon/releases/download/V1.9.5/Vmoon-V1.9.5.zip" data-descarga-windows download="Vmoon-V1.9.5.zip">
               <span class="btn__icono">⬇</span>
-              <span class="btn__txt"><b>Descargar para Windows</b><small>v<span data-version>1.9.4</span> beta educativa</small></span>
+              <span class="btn__txt"><b>Descargar para Windows</b><small>v<span data-version>1.9.5</span> beta educativa</small></span>
             </a>
             <button class="btn btn--grande btn--apagado" type="button" id="btnLinux" aria-disabled="true">
               <span class="btn__icono">🐧</span>
@@ -72,8 +79,8 @@
           <!-- REQUISITOS DEL SISTEMA (los valores se editan en js/extras.js) -->
           <ul class="requisitos" aria-label="Requisitos del sistema">
             <li><span aria-hidden="true">🪟</span><div><b>Sistema</b><small data-req="sistema">Windows 10 u 11</small></div></li>
-            <li><span aria-hidden="true">📦</span><div><b>Instalador</b><small data-req="tamano">84,2 MB</small></div></li>
-            <li><span aria-hidden="true">💾</span><div><b>En disco</b><small data-req="espacio">212,3 MB</small></div></li>
+            <li><span aria-hidden="true">📦</span><div><b>Instalador</b><small data-req="tamano">92,0 MB</small></div></li>
+            <li><span aria-hidden="true">💾</span><div><b>En disco</b><small data-req="espacio">116,9 MB</small></div></li>
           </ul>
 
           <ul class="hero__datos">
@@ -163,7 +170,7 @@
         <header class="seccion__cab">
           <p class="etiqueta etiqueta--naranja">Estudiar todos los días</p>
           <h2>Tu <span class="resalta resalta--fuego">racha</span>, tu foco, tu nivel</h2>
-          <p class="seccion__sub">Programar es práctica. vsMOON cuenta el tiempo que de verdad estás escribiendo código y te ayuda a no perder el hilo.</p>
+          <p class="seccion__sub">Programar es práctica. vmoon cuenta el tiempo que de verdad estás escribiendo código y te ayuda a no perder el hilo.</p>
         </header>
 
         <div class="estudio-grid">
@@ -205,7 +212,7 @@
             <div class="ventana">
               <div class="ventana__barra"><i></i><i></i><i></i><span>Estudio · Pomodoro y estadísticas</span></div>
               <!-- CAPTURA · Ventana de estudio (ya incluida; reemplázala por tu captura real si quieres) -->
-              <img src="img/capturas/estudio-pomodoro.png" alt="Ventana de estudio de vsMOON con pomodoro, racha, gráfica semanal y logros"
+              <img src="img/capturas/estudio-pomodoro.png" alt="Ventana de estudio de vmoon con pomodoro, racha, gráfica semanal y logros"
                    data-pose="Captura de la ventana “Pomodoro y estadísticas” con el sticker de Mr. Pixel.">
             </div>
             <div class="niveles">
@@ -258,14 +265,14 @@
       <div class="wrap">
         <header class="seccion__cab">
           <p class="etiqueta">Míralo por dentro</p>
-          <h2>Así se ve vsMOON</h2>
+          <h2>Así se ve vmoon</h2>
         </header>
 
         <div class="galeria">
           <figure class="captura captura--grande reveal">
-            <div class="ventana"><div class="ventana__barra"><i></i><i></i><i></i><span>vsMOON</span></div>
+            <div class="ventana"><div class="ventana__barra"><i></i><i></i><i></i><span>vmoon</span></div>
               <!-- CAPTURA 1 -->
-              <img src="img/capturas/editor-principal.png" alt="Editor principal de vsMOON"
+              <img src="img/capturas/editor-principal.png" alt="Editor principal de vmoon"
                    data-pose="Captura del editor principal con código abierto, el explorador a la izquierda y Mr. Pixel abajo a la derecha. (1600×900)">
             </div>
             <figcaption>El editor principal, con Mr. Pixel abajo a la derecha.</figcaption>
@@ -302,7 +309,7 @@
       <div class="wrap">
         <header class="seccion__cab">
           <p class="etiqueta etiqueta--verde">Windows</p>
-          <h2>Instálalo en 7 pasos</h2>
+          <h2>Instálalo en 8 pasos</h2>
           <p class="seccion__sub">Sin complicaciones. Sigue los pasos con las imágenes.</p>
         </header>
 
@@ -312,23 +319,29 @@
           </ol>
 
           <div class="pasos__escena">
-            <!-- ============ PASO 1 ============ -->
+            <!-- ============ PASO 0 ============ -->
             <article class="paso" data-titulo="Descomprime ZIP o abre EXE">
-              <figure class="slot slot--paso"><img src="img/instalacion/paso-1.svg" alt="Ejemplo de un archivo ZIP de vsMOON y la opción para extraerlo" data-pose="Ilustración del archivo ZIP de vsMOON y la opción Extraer todo."></figure>
-              <h3><span class="num">1</span> Descomprime el ZIP o abre el EXE</h3>
+              <figure class="slot slot--paso"><img src="img/instalacion/paso-0.svg" alt="Ejemplo de un archivo ZIP de vmoon y la opción para extraerlo" data-pose="Ilustración del archivo ZIP de vmoon y la opción Extraer todo."></figure>
+              <h3><span class="num">0</span> Descomprime el ZIP o abre el EXE</h3>
               <p>Si descargaste un ZIP, haz clic derecho y selecciona <b>Extraer todo</b>. Si descargaste el instalador EXE, ábrelo directamente. Después, abre la carpeta extraída si aplica.</p>
             </article>
-            <!-- ============ PASO 2 ============ -->
+            <!-- ============ PASO 1 ============ -->
             <article class="paso" data-titulo="Selecciona la carpeta de destino">
-              <figure class="slot slot--paso"><img src="img/instalacion/paso-2.png" alt="Asistente de instalación: selección de la carpeta de destino" data-pose="Captura del paso 2: selección de la carpeta de destino de vsMOON. (1280×720)"></figure>
-              <h3><span class="num">2</span> Selecciona la carpeta de destino</h3>
+              <figure class="slot slot--paso"><img src="img/instalacion/paso-1.png" alt="Asistente de instalación: selección de la carpeta de destino" data-pose="Captura del paso 1: selección de la carpeta de destino de vmoon. (1280×720)"></figure>
+              <h3><span class="num">1</span> Selecciona la carpeta de destino</h3>
               <p>Deja la carpeta de destino predeterminada o pulsa <b>Examinar</b> para elegir otra. Cuando estés listo, pulsa <b>Siguiente</b>.</p>
+            </article>
+            <!-- ============ PASO 2 ============ -->
+            <article class="paso" data-titulo="Acepta los términos de la licencia">
+              <figure class="slot slot--paso"><img src="img/instalacion/paso-2.png" alt="Asistente de instalación: acuerdo de licencia de uso de vmoon" data-pose="Captura del paso 2: aceptación del acuerdo de licencia de uso de vmoon. (1280×720)"></figure>
+              <h3><span class="num">2</span> Acepta los términos de la licencia</h3>
+              <p>Lee el acuerdo de licencia, marca <b>Acepto el acuerdo</b> y pulsa <b>Siguiente</b> para continuar.</p>
             </article>
             <!-- ============ PASO 3 ============ -->
             <article class="paso" data-titulo="Elige la carpeta del menú Inicio">
               <figure class="slot slot--paso"><img src="img/instalacion/paso-3.png" alt="Asistente de instalación: selección de la carpeta del menú Inicio" data-pose="Captura del paso 3: selección de la carpeta del menú Inicio para los accesos directos. (1280×720)"></figure>
               <h3><span class="num">3</span> Selecciona la carpeta del menú Inicio</h3>
-              <p>Puedes dejar <b>vsMOON</b> como nombre de la carpeta de accesos directos. Pulsa <b>Siguiente</b> para continuar.</p>
+              <p>Puedes dejar <b>vmoon</b> como nombre de la carpeta de accesos directos. Pulsa <b>Siguiente</b> para continuar.</p>
             </article>
             <!-- ============ PASO 4 ============ -->
             <article class="paso" data-titulo="Crea el acceso directo">
@@ -337,27 +350,27 @@
               <p>Marca <b>Crear un acceso directo en el escritorio</b> si quieres tenerlo a mano. Después, pulsa <b>Siguiente</b>.</p>
             </article>
             <!-- ============ PASO 5 ============ -->
-            <article class="paso" data-titulo="Instala vsMOON">
-              <figure class="slot slot--paso"><img src="img/instalacion/paso-5.png" alt="Asistente de instalación: resumen antes de instalar vsMOON" data-pose="Captura del paso 5: resumen de la configuración antes de instalar. (1280×720)"></figure>
+            <article class="paso" data-titulo="Instala vmoon">
+              <figure class="slot slot--paso"><img src="img/instalacion/paso-5.png" alt="Asistente de instalación: resumen antes de instalar vmoon" data-pose="Captura del paso 5: resumen de la configuración antes de instalar. (1280×720)"></figure>
               <h3><span class="num">5</span> Listo para instalar</h3>
               <p>Revisa las opciones elegidas y pulsa <b>Instalar</b> para comenzar.</p>
             </article>
             <!-- ============ PASO 6 ============ -->
             <article class="paso" data-titulo="Espera a que termine">
-              <figure class="slot slot--paso"><img src="img/instalacion/paso-6.png" alt="Asistente de instalación: progreso de instalación de vsMOON" data-pose="Captura del paso 6: progreso de instalación de vsMOON. (1280×720)"></figure>
+              <figure class="slot slot--paso"><img src="img/instalacion/paso-6.png" alt="Asistente de instalación: progreso de instalación de vmoon" data-pose="Captura del paso 6: progreso de instalación de vmoon. (1280×720)"></figure>
               <h3><span class="num">6</span> Espera a que termine</h3>
               <p>El asistente copiará los archivos necesarios. Espera a que finalice; no cierres la ventana durante el proceso.</p>
             </article>
             <!-- ============ PASO 7 ============ -->
-            <article class="paso" data-titulo="Finaliza y disfruta vsMOON">
-              <figure class="slot slot--paso"><img src="img/instalacion/paso-7.png" alt="Asistente de instalación: vsMOON instalado y listo para abrir" data-pose="Captura del paso 7: instalación finalizada, con la opción de ejecutar vsMOON y el botón Finalizar. (1280×720)"></figure>
-              <h3><span class="num">7</span> Finaliza y disfruta de vsMOON</h3>
-              <p>Pulsa <b>Finalizar</b> y abre vsMOON desde el acceso directo o el menú Inicio. ¡A disfrutar!</p>
+            <article class="paso" data-titulo="Finaliza y disfruta vmoon">
+              <figure class="slot slot--paso"><img src="img/instalacion/paso-7.png" alt="Asistente de instalación: vmoon instalado y listo para abrir" data-pose="Captura del paso 7: instalación finalizada, con la opción de ejecutar vmoon y el botón Finalizar. (1280×720)"></figure>
+              <h3><span class="num">7</span> Finaliza y disfruta de vmoon</h3>
+              <p>Pulsa <b>Finalizar</b> y abre vmoon desde el acceso directo o el menú Inicio. ¡A disfrutar!</p>
             </article>
 
             <div class="pasos__ctrl">
               <button class="btn btn--mini btn--fantasma" id="pasoPrev" type="button">← Anterior</button>
-              <span class="pasos__cont" id="pasoCont">1 / 7</span>
+              <span class="pasos__cont" id="pasoCont">1 / 8</span>
               <button class="btn btn--mini" id="pasoNext" type="button">Siguiente →</button>
             </div>
           </div>
@@ -384,7 +397,7 @@
         <header class="seccion__cab">
           <p class="etiqueta etiqueta--naranja">Siempre avanzando</p>
           <h2>Novedades y lo que viene</h2>
-          <p class="seccion__sub">Qué trae esta versión y hacia dónde va vsMOON.</p>
+          <p class="seccion__sub">Qué trae esta versión y hacia dónde va vmoon.</p>
         </header>
 
         <div class="novedades">
@@ -392,30 +405,33 @@
           <article class="cambios reveal">
             <header class="cambios__cab">
               <h3>Registro de cambios</h3>
-              <span class="version-tag">v<span data-version>1.9.4</span> <span data-canal>beta educativa</span></span>
+              <span class="version-tag">v<span data-version>1.9.5</span> <span data-canal>beta educativa</span></span>
             </header>
             <p class="cambios__fecha" data-fecha-version hidden></p>
 
             <div class="cambios__grupo">
               <h4><span class="tag tag--nuevo">Nuevo</span></h4>
               <ul>
-                <li>Compatibilidad para leer archivos JSON y soporte para nuevos lenguajes de programación.</li>
-                <li>Paneles reorganizables para que puedas adaptar el espacio de trabajo a tu gusto.</li>
-                <li>Arrastra archivos desde fuera del editor y renómbralos directamente desde la aplicación.</li>
+                <li>Asistente de inteligencia artificial con Gemini, conectado mediante una API creada por el usuario.</li>
+                <li>Perfiles personalizados para adaptar vmoon a tu forma de trabajar.</li>
               </ul>
             </div>
             <div class="cambios__grupo">
               <h4><span class="tag tag--mejora">Mejorado</span></h4>
               <ul>
-                <li>Diseño de ventanas renovado, pestañas integradas mejoradas y nuevas opciones de personalización.</li>
+                <li>Diseño y organización de los paneles mejorados para ofrecer una experiencia más clara.</li>
+                <li>Mejoras para Rust, HTML, CSS y JSON.</li>
+                <li>El espacio que ocupa vmoon instalado se redujo de más de 200 MB a 116,9 MB.</li>
               </ul>
             </div>
             <div class="cambios__grupo">
               <h4><span class="tag tag--fix">Corregido</span></h4>
               <ul>
-                <li>Corregidos errores que aparecían al cambiar de tema y al crear archivos.</li>
+                <li>Errores visuales en herramientas como la ventana de base de datos.</li>
+                <li>Un error que podía provocar el reinicio rápido de la aplicación.</li>
               </ul>
             </div>
+            <p>¡Gracias por descargar vmoon y apoyar este proyecto!</p>
           </article>
 
           <!-- ======== HOJA DE RUTA ======== -->
@@ -452,8 +468,8 @@
         </figure>
         <div>
           <h2>¿Listo para estudiar con Mr. Pixel?</h2>
-          <p>Descarga vsMOON <span data-version>1.9.4</span> <span data-canal>beta educativa</span> y descubre sus nuevas opciones de personalización.</p>
-          <a class="btn btn--grande" href="https://github.com/css40/download-vsmoon/releases/download/V1.9.4/Vsmoon-V1.9.4.zip" data-descarga-windows download="Vsmoon-V1.9.4.zip">
+          <p>Descarga vmoon <span data-version>1.9.5</span> <span data-canal>beta educativa</span> y descubre sus nuevas opciones de personalización.</p>
+          <a class="btn btn--grande" href="https://github.com/css40/download-vsmoon/releases/download/V1.9.5/Vmoon-V1.9.5.zip" data-descarga-windows download="Vmoon-V1.9.5.zip">
             <span class="btn__icono">⬇</span>
             <span class="btn__txt"><b>Descargar para Windows</b><small>Linux: próximamente</small></span>
           </a>
@@ -465,7 +481,7 @@
     <section class="seccion" id="dev">
       <div class="wrap">
         <header class="seccion__cab">
-          <p class="etiqueta">Detrás de VsMoon</p>
+          <p class="etiqueta">Detrás de vmoon</p>
           <h2>El desarrollador</h2>
         </header>
 
@@ -485,7 +501,7 @@
           <div class="dev__texto">
             <p class="chip">Estudiante · Desarrollador</p>
             <h3 data-dev-nombre>Tu nombre aquí</h3>
-            <p data-dev-bio>Cuéntales quién eres: tu carrera, por qué creaste vsMOON y qué problema de estudiante querías resolver. Dos o tres frases bastan.</p>
+            <p data-dev-bio>Cuéntales quién eres: tu carrera, por qué creaste vmoon y qué problema de estudiante querías resolver. Dos o tres frases bastan.</p>
             <blockquote>“Más que un entorno de desarrollo, el universo donde tus ideas de código alcanzan la órbita.”</blockquote>
             <div class="dev__roles">
               <h4>Roles que cumplo</h4>
@@ -519,20 +535,20 @@
         <!-- CARA 1 · Mr. Pixel -->
         <div class="cara cara--frente">
           <span class="cara__clip"></span>
-          <div class="cara__cab"><b>vsMOON</b><i>BETA</i></div>
+          <div class="cara__cab"><b>vmoon</b><i>BETA</i></div>
           <figure class="cara__foto slot">
             <!-- IMAGEN 12 · busto de Mr. Pixel para el gafete (si no existe, usa hero-saludando.png) -->
             <img src="img/mrpixel/miniyo.png" data-respaldo="img/mrpixel/hero-saludando.png" alt="Mr. Pixel"
                  data-pose="Busto de Mr. Pixel (cara y hombros) mirando al frente, sonriendo. Cuadrada 300×300, fondo transparente.">
           </figure>
           <div class="cara__datos"><strong>MR. PIXEL</strong><span>Compañero de estudio</span></div>
-          <div class="cara__pie"><small>v<span data-version>1.9.4</span> · educativa</small><span class="codigo"></span></div>
+          <div class="cara__pie"><small>v<span data-version>1.9.5</span> · educativa</small><span class="codigo"></span></div>
         </div>
 
         <!-- CARA 2 · desarrollador -->
         <div class="cara cara--dorso">
           <span class="cara__clip"></span>
-          <div class="cara__cab"><b>VsMOON</b><i>DEV</i></div>
+          <div class="cara__cab"><b>vmoon</b><i>DEV</i></div>
           <figure class="cara__foto slot">
             <img src="img/mrpixel/miniavatar.png" alt="Avatar del desarrollador"
                  data-pose="Tu avatar o tu foto (cuadrada, 500×500). Es la misma imagen de la sección del desarrollador.">
@@ -550,8 +566,8 @@
   <footer class="pie">
     <div class="wrap pie__grid">
       <div>
-        <p class="logo__txt">vs<b>MOON</b></p>
-        <p class="pie__peq">Versión <span data-version>1.9.4</span> · <span data-canal>beta educativa</span></p>
+        <p class="logo__txt">v<b>moon</b></p>
+        <p class="pie__peq">Versión <span data-version>1.9.5</span> · <span data-canal>beta educativa</span></p>
         <p class="pie__peq">Tu entorno, tu universo, tu código.</p>
       </div>
       <!-- IMAGEN 11 -->
@@ -560,16 +576,17 @@
              data-pose="Mr. Pixel asomándose desde el borde inferior, despidiéndose con la mano. Solo cabeza y brazo. (300×200, fondo transparente)">
       </figure>
       <div class="pie__links">
-        <a href="https://github.com/css40/download-vsmoon/releases/download/V1.9.4/Vsmoon-V1.9.4.zip" download="Vsmoon-V1.9.4.zip">Descargar</a>
+        <a href="https://github.com/css40/download-vsmoon/releases/download/V1.9.5/Vmoon-V1.9.5.zip" download="Vmoon-V1.9.5.zip">Descargar</a>
         <a href="#instalacion">Instalación</a>
         <a href="#dev">Desarrollador</a>
       </div>
     </div>
-    <p class="pie__copy">© <span id="anio"></span> vsMOON · Hecho con  muchos pixeles.</p>
+    <p class="pie__copy">© <span id="anio"></span> vmoon · Hecho con  muchos pixeles.</p>
   </footer>
 
   <script src="js/main.js"></script>
   <script src="js/gafete.js"></script>
   <script src="js/extras.js"></script>
+  <script src="js/ruleta.js"></script>
 </body>
 </html>

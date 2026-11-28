@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title description">
-  <title id="title">Extraer el archivo ZIP de vsMOON</title>
-  <desc id="description">Ilustración de un archivo ZIP de vsMOON y la opción Extraer todo; si se descarga un instalador EXE, se abre directamente.</desc>
+  <title id="title">Extraer el archivo ZIP de vmoon</title>
+  <desc id="description">Ilustración de un archivo ZIP de vmoon y la opción Extraer todo; si se descarga un instalador EXE, se abre directamente.</desc>
   <rect width="1200" height="900" fill="#fff"/>
   <rect x="64" y="64" width="1072" height="772" rx="18" fill="#f7f8fb" stroke="#1c1d21" stroke-width="8"/>
   <path d="M64 150h1072" stroke="#1c1d21" stroke-width="8"/>
@@ -19,7 +19,7 @@
   <path d="M430 262h24" stroke="#1c1d21" stroke-width="10" stroke-linecap="round"/>
   <rect x="250" y="362" width="126" height="160" rx="10" fill="#a89bc4" stroke="#1c1d21" stroke-width="8"/>
   <path d="M282 362v44h62v-44M313 407v83m-20-20 20 20 20-20" fill="none" stroke="#1c1d21" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="313" y="570" fill="#1c1d21" font-family="Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle">vsMOON.zip</text>
+  <text x="313" y="570" fill="#1c1d21" font-family="Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle">vmoon.zip</text>
   <text x="313" y="614" fill="#55585f" font-family="Arial, sans-serif" font-size="24" text-anchor="middle">Archivo descargado</text>
 
   <path d="M536 444h118m-34-34 34 34-34 34" fill="none" stroke="#8d9dca" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>

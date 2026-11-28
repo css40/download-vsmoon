@@ -1,4 +1,4 @@
-# Imágenes de vsMOON — qué crear y dónde ponerlo
+# Imágenes de vmoon — qué crear y dónde ponerlo
 
 Todas las imágenes de Mr. Pixel: PNG con fondo transparente. Mientras falte un archivo, la web muestra un recuadro punteado con su nombre y descripción.
 
@@ -23,5 +23,5 @@ Todas las imágenes de Mr. Pixel: PNG con fondo transparente. Mientras falte un 
 editor-principal.png (1600×900), errores-espanol.png (1000×700), vista-previa.png (1000×700).
 Ya incluidas: estudio-pomodoro.png y estudio-listo.png (son de prueba, con datos inventados; cámbialas por las tuyas).
 
-## Instalación  →  img/instalacion/paso-1.svg y paso-2.png … paso-7.png
-La ilustración del paso 1 muestra cómo extraer el ZIP. Las capturas restantes se muestran completas, sin recortar.
+## Instalación  →  img/instalacion/paso-0.svg y paso-1.png … paso-7.png
+El paso 0 muestra cómo extraer el ZIP; el paso 1, la selección de carpeta; y el paso 2, la aceptación de la licencia. Las capturas restantes se muestran completas, sin recortar.

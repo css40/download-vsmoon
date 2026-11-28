@@ -3,41 +3,48 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Proyectos y betas · PixelBlade · vsMOON</title>
-  <meta name="description" content="Próximos proyectos y betas en curso de PixelBlade: Dungeon Night, Studio Sun, vsMOON Android y My Pixel Web. Hecho por un estudiante, para estudiantes.">
+  <title>Proyectos y betas · PixelBlade · vmoon</title>
+  <meta name="description" content="Próximos proyectos y betas en curso de PixelBlade: Dungeon Night, Studio Sun, vmoon Android y My Pixel Web. Hecho por un estudiante, para estudiantes.">
   <meta name="theme-color" content="#1c1d21">
 
   <!-- ===== IMAGEN PARA COMPARTIR ===== -->
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="vsMOON · PixelBlade">
+  <meta property="og:site_name" content="vmoon · PixelBlade">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="Proyectos y betas · PixelBlade">
-  <meta property="og:description" content="Dungeon Night, Studio Sun, vsMOON Android y My Pixel Web: lo que se está cocinando en el taller de PixelBlade.">
-  <meta property="og:url" content="https://css40.github.io/download-vsmoon/proyectos.html">
-  <meta property="og:image" content="https://css40.github.io/download-vsmoon/img/compartir.png">
+  <meta property="og:description" content="Dungeon Night, Studio Sun, vmoon Android y My Pixel Web: lo que se está cocinando en el taller de PixelBlade.">
+  <meta property="og:url" content="https://css40.github.io/download-vmoon/proyectos.html">
+  <meta property="og:image" content="https://css40.github.io/download-vmoon/img/compartir.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/png" href="img/proyectos/vsmoon-android/logo.png">
+  <link rel="icon" type="image/png" href="img/proyectos/vmoon-android/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/proyectos.css">
+  <link rel="stylesheet" href="css/ruleta.css">
+  <link rel="stylesheet" href="css/navidad.css">
+  <script src="js/navidad.js"></script>
 </head>
 <body>
   <!-- ============================================================ NAV -->
   <header class="nav" id="nav">
-    <a class="logo" href="index.html" aria-label="vsMOON, volver al inicio">
-      <img class="logo__img" src="img/proyectos/vsmoon-android/logo.png" alt="" width="30" height="30" data-opcional>
-      <span class="logo__txt">vs<b>MOON</b></span>
+    <a class="logo" href="index.html" aria-label="vmoon, volver al inicio">
+      <img class="logo__img" src="img/proyectos/vmoon-android/logo.png" alt="" width="30" height="30" data-opcional>
+      <span class="logo__txt">v<b>moon</b></span>
     </a>
     <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
     <nav class="nav__links" id="navLinks">
-      <a href="index.html">← Inicio</a>
+      <a href="index.html" data-rl-label="Inicio">← Inicio</a>
       <a href="#pixelblade">PixelBlade</a>
       <a href="#proyectos">Proyectos</a>
       <a href="#contacto">Contacto</a>
-      <a class="btn btn--mini" href="https://github.com/css40/download-vsmoon/releases/download/V1.9.4/Vsmoon-V1.9.4.zip">Descargar vsMOON</a>
+      <a class="btn btn--mini" href="https://github.com/css40/download-vsmoon/releases/download/V1.9.5/Vmoon-V1.9.5.zip">Descargar vmoon</a>
     </nav>
+    <button class="rl-lanzador" id="rlLanzador" type="button" aria-haspopup="dialog" aria-controls="rlOverlay" aria-expanded="false">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 4v6M16 22v6M4 16h6M22 16h6M7.5 7.5l4.2 4.2M20.3 20.3l4.2 4.2M24.5 7.5l-4.2 4.2M11.7 20.3l-4.2 4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/><circle cx="16" cy="16" r="3" fill="#ffd24a"/></svg>
+      <span>Menú</span>
+    </button>
   </header>
 
   <main>
@@ -47,16 +54,16 @@
         <div class="hero__texto">
           <p class="chip chip--version"><span class="punto"></span> En el taller · proyectos de PixelBlade</p>
           <h1>Lo que se está cocinando en el taller de <span class="resalta">PixelBlade</span>.</h1>
-          <p class="hero__sub">Betas en curso y próximos proyectos: un juego, un programa para dibujar, vsMOON en tu teléfono y una web para conversar con Mr. Pixel. Todo <strong>hecho por un estudiante, para estudiantes</strong>.</p>
+          <p class="hero__sub">Betas en curso y próximos proyectos: un juego, un programa para dibujar, vmoon en tu teléfono y una web para conversar con Mr. Pixel. Todo <strong>hecho por un estudiante, para estudiantes</strong>.</p>
 
           <div class="hero__cta">
             <a class="btn btn--grande" href="#proyectos">
               <span class="btn__icono">🛠️</span>
               <span class="btn__txt"><b>Ver los proyectos</b><small>4 en camino</small></span>
             </a>
-            <a class="btn btn--grande" href="https://github.com/css40/download-vsmoon/releases/download/V1.9.4/Vsmoon-V1.9.4.zip">
+            <a class="btn btn--grande" href="https://github.com/css40/download-vsmoon/releases/download/V1.9.5/Vmoon-V1.9.5.zip">
               <span class="btn__icono">⬇</span>
-              <span class="btn__txt"><b>Descargar vsMOON</b><small>v<span data-version>1.9.4</span> beta educativa</small></span>
+              <span class="btn__txt"><b>Descargar vmoon</b><small>v<span data-version>1.9.5</span> beta educativa</small></span>
             </a>
           </div>
           <ul class="hero__datos">
@@ -100,7 +107,7 @@
           <div class="marca__texto">
             <p class="chip">Marca de desarrollador</p>
             <h3>Pixel + Blade</h3>
-            <p><b>PixelBlade</b> es la marca con la que creamos nuestros proyectos: herramientas para estudiantes, juegos en pixel art y utilidades creativas. vsMOON, Mr. Pixel y todo lo que verás más abajo nacen bajo este nombre.</p>
+            <p><b>PixelBlade</b> es la marca con la que creamos nuestros proyectos: herramientas para estudiantes, juegos en pixel art y utilidades creativas. vmoon, Mr. Pixel y todo lo que verás más abajo nacen bajo este nombre.</p>
             <div class="marca__sig">
               <div><span class="sig__ico">▦</span><b>Pixel</b><small>La unidad más pequeña de una imagen: cuidamos hasta el último detalle.</small></div>
               <div><span class="sig__ico">⚔</span><b>Blade</b><small>El filo: herramientas precisas y útiles, que sirven de verdad.</small></div>
@@ -139,11 +146,11 @@
             <div><b>Studio Sun</b><small>Programa para dibujar y editar imágenes</small></div>
             <span class="estado-tag estado-tag--desarrollo">En desarrollo</span>
           </a>
-          <a class="pi pi--verde reveal" href="#vsmoon-android">
+          <a class="pi pi--verde reveal" href="#vmoon-android">
             <figure class="slot slot--logo">
-              <img src="img/proyectos/vsmoon-android/logo.png" alt="Logo de vsMOON Android" data-pose="Logo de vsMOON Android (cuadrado 300×300, fondo transparente).">
+              <img src="img/proyectos/vmoon-android/logo.png" alt="Logo de vmoon Android" data-pose="Logo de vmoon Android (cuadrado 300×300, fondo transparente).">
             </figure>
-            <div><b>vsMOON Android</b><small>Beta de vsMOON para el teléfono</small></div>
+            <div><b>vmoon Android</b><small>Beta de vmoon para el teléfono</small></div>
             <span class="estado-tag estado-tag--beta">Beta en curso</span>
           </a>
           <a class="pi pi--azul reveal" href="#my-pixel-web">
@@ -268,19 +275,19 @@
       </div>
     </section>
 
-    <!-- ============================================================ PROYECTO 3 · VSMOON ANDROID -->
-    <section class="seccion proy" id="vsmoon-android" data-color="verde">
+    <!-- ============================================================ PROYECTO 3 · vmoon ANDROID -->
+    <section class="seccion proy" id="vmoon-android" data-color="verde">
       <div class="wrap">
         <article class="proy__cab proy--verde reveal">
           <figure class="slot slot--logo-grande">
-            <!-- LOGO · vsMOON Android -->
-            <img src="img/proyectos/vsmoon-android/logo.png" alt="Logo de vsMOON Android" data-pose="Logo de vsMOON Android (cuadrado 400×400, fondo transparente).">
+            <!-- LOGO · vmoon Android -->
+            <img src="img/proyectos/vmoon-android/logo.png" alt="Logo de vmoon Android" data-pose="Logo de vmoon Android (cuadrado 400×400, fondo transparente).">
           </figure>
           <div class="proy__texto">
             <div class="proy__etiquetas"><span class="estado-tag estado-tag--beta">Beta en curso</span><span class="plat">📱 Android</span></div>
-            <h2>📱 vsMOON Android</h2>
-            <p class="proy__tipo">Beta de vsMOON para el teléfono</p>
-            <p>La versión de vsMOON para Android: llevar el editor y a Mr. Pixel contigo para practicar desde el teléfono.</p>
+            <h2>📱 vmoon Android</h2>
+            <p class="proy__tipo">Beta de vmoon para el teléfono</p>
+            <p>La versión de vmoon para Android: llevar el editor y a Mr. Pixel contigo para practicar desde el teléfono.</p>
             <ul class="proy__puntos"><li>Beta en curso para Android</li><li>Pensada para repasar y practicar desde el móvil</li><li>Con Mr. Pixel como compañero de estudio</li></ul>
             <div class="proy__acciones">
               <a class="btn btn--mini" href="#" data-enlace="redes" target="_blank" rel="noopener">🔔 Seguir el avance</a>
@@ -288,40 +295,40 @@
             </div>
           </div>
           <figure class="slot slot--proy-pixel">
-            <!-- MR. PIXEL · vsMOON Android -->
-            <img src="img/mrpixel/proy-vsmoon-android.png" alt="Mr. Pixel y vsMOON Android" data-pose="Mr. Pixel sosteniendo un teléfono grande con la pantalla encendida y una sonrisa de “mira, ya cabe en tu bolsillo”. (400×400, fondo transparente)">
+            <!-- MR. PIXEL · vmoon Android -->
+            <img src="img/mrpixel/proy-vmoon-android.png" alt="Mr. Pixel y vmoon Android" data-pose="Mr. Pixel sosteniendo un teléfono grande con la pantalla encendida y una sonrisa de “mira, ya cabe en tu bolsillo”. (400×400, fondo transparente)">
           </figure>
         </article>
 
-        <div class="galeria5 galeria5--movil reveal" data-galeria="vsmoon-android" aria-label="Seis capturas móviles de vsMOON Android">
+        <div class="galeria5 galeria5--movil reveal" data-galeria="vmoon-android" aria-label="Seis capturas móviles de vmoon Android">
             <figure class="cap cap--grande">
-              <!-- CAPTURA 1 · vsMOON Android -->
-              <img src="img/proyectos/vsmoon-android/captura-1.png" alt="vsMOON Android: captura 1" data-pose="Captura vertical de la aplicación vsMOON abierta en un teléfono Android.">
+              <!-- CAPTURA 1 · vmoon Android -->
+              <img src="img/proyectos/vmoon-android/captura-1.png" alt="vmoon Android: captura 1" data-pose="Captura vertical de la aplicación vmoon abierta en un teléfono Android.">
               <figcaption>01</figcaption>
             </figure>
             <figure class="cap">
-              <!-- CAPTURA 2 · vsMOON Android -->
-              <img src="img/proyectos/vsmoon-android/captura-2.png" alt="vsMOON Android: captura 2" data-pose="Captura vertical de la ventana de estudio con pomodoro y racha en un teléfono Android.">
+              <!-- CAPTURA 2 · vmoon Android -->
+              <img src="img/proyectos/vmoon-android/captura-2.png" alt="vmoon Android: captura 2" data-pose="Captura vertical de la ventana de estudio con pomodoro y racha en un teléfono Android.">
               <figcaption>02</figcaption>
             </figure>
             <figure class="cap">
-              <!-- CAPTURA 3 · vsMOON Android -->
-              <img src="img/proyectos/vsmoon-android/captura-3.png" alt="vsMOON Android: captura 3" data-pose="Captura vertical de un error explicado en español en un teléfono Android.">
+              <!-- CAPTURA 3 · vmoon Android -->
+              <img src="img/proyectos/vmoon-android/captura-3.png" alt="vmoon Android: captura 3" data-pose="Captura vertical de un error explicado en español en un teléfono Android.">
               <figcaption>03</figcaption>
             </figure>
             <figure class="cap">
-              <!-- CAPTURA 4 · vsMOON Android -->
-              <img src="img/proyectos/vsmoon-android/captura-4.png" alt="vsMOON Android: captura 4" data-pose="Captura vertical de los logros y el nivel en un teléfono Android.">
+              <!-- CAPTURA 4 · vmoon Android -->
+              <img src="img/proyectos/vmoon-android/captura-4.png" alt="vmoon Android: captura 4" data-pose="Captura vertical de los logros y el nivel en un teléfono Android.">
               <figcaption>04</figcaption>
             </figure>
             <figure class="cap">
-              <!-- CAPTURA 5 · vsMOON Android -->
-              <img src="img/proyectos/vsmoon-android/captura-5.png" alt="vsMOON Android: captura 5" data-pose="Captura vertical de la pantalla de inicio de vsMOON en un teléfono Android.">
+              <!-- CAPTURA 5 · vmoon Android -->
+              <img src="img/proyectos/vmoon-android/captura-5.png" alt="vmoon Android: captura 5" data-pose="Captura vertical de la pantalla de inicio de vmoon en un teléfono Android.">
               <figcaption>05</figcaption>
             </figure>
             <figure class="cap">
-              <!-- CAPTURA 6 · vsMOON Android -->
-              <img src="img/proyectos/vsmoon-android/captura-6.png" alt="vsMOON Android: captura 6" data-pose="Captura vertical adicional de vsMOON funcionando en un teléfono Android.">
+              <!-- CAPTURA 6 · vmoon Android -->
+              <img src="img/proyectos/vmoon-android/captura-6.png" alt="vmoon Android: captura 6" data-pose="Captura vertical adicional de vmoon funcionando en un teléfono Android.">
               <figcaption>06</figcaption>
             </figure>
         </div>
@@ -421,19 +428,19 @@
         <!-- CARA 1 · Mr. Pixel -->
         <div class="cara cara--frente">
           <span class="cara__clip"></span>
-          <div class="cara__cab"><b>vsMOON</b><i>BETA</i></div>
+          <div class="cara__cab"><b>vmoon</b><i>BETA</i></div>
           <figure class="cara__foto slot">
             <img src="img/mrpixel/miniyo.png" data-respaldo="img/mrpixel/hero-saludando.png" alt="Mr. Pixel"
                  data-pose="Busto de Mr. Pixel (cara y hombros) mirando al frente, sonriendo. Cuadrada 300×300, fondo transparente.">
           </figure>
           <div class="cara__datos"><strong>MR. PIXEL</strong><span>Compañero de estudio</span></div>
-          <div class="cara__pie"><small>v<span data-version>1.9.4</span> · educativa</small><span class="codigo"></span></div>
+          <div class="cara__pie"><small>v<span data-version>1.9.5</span> · educativa</small><span class="codigo"></span></div>
         </div>
 
         <!-- CARA 2 · desarrollador -->
         <div class="cara cara--dorso">
           <span class="cara__clip"></span>
-          <div class="cara__cab"><b>vsMOON</b><i>DEV</i></div>
+          <div class="cara__cab"><b>vmoon</b><i>DEV</i></div>
           <figure class="cara__foto slot">
             <img src="img/mrpixel/miniavatar.png" alt="Avatar del desarrollador"
                  data-pose="Tu avatar o tu foto (cuadrada, 500×500). Es la misma imagen de la sección del desarrollador.">
@@ -451,7 +458,7 @@
   <footer class="pie">
     <div class="wrap pie__grid">
       <div>
-        <p class="logo__txt">vs<b>MOON</b></p>
+        <p class="logo__txt">v<b>moon</b></p>
         <p class="pie__peq">Un proyecto de PixelBlade</p>
         <p class="pie__peq">Tu entorno, tu universo, tu código.</p>
       </div>
@@ -461,16 +468,17 @@
       </figure>
       <div class="pie__links">
         <a href="index.html">Inicio</a>
-        <a href="https://github.com/css40/download-vsmoon/releases/download/V1.9.4/Vsmoon-V1.9.4.zip">Descargar vsMOON</a>
+        <a href="https://github.com/css40/download-vsmoon/releases/download/V1.9.5/Vmoon-V1.9.5.zip">Descargar vmoon</a>
         <a href="#proyectos">Proyectos</a>
         <a href="#pixelblade">PixelBlade</a>
       </div>
     </div>
-    <p class="pie__copy">© <span id="anio"></span> PixelBlade · vsMOON · Hecho con muchos pixeles.</p>
+    <p class="pie__copy">© <span id="anio"></span> PixelBlade · vmoon · Hecho con muchos pixeles.</p>
   </footer>
 
   <script src="js/main.js"></script>
   <script src="js/gafete.js"></script>
   <script src="js/proyectos.js"></script>
+  <script src="js/ruleta.js"></script>
 </body>
 </html>

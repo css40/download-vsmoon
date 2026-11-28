@@ -1,13 +1,13 @@
 /* =====================================================================
-   vsMOON · web de descarga
+   vmoon · web de descarga
    ► Lo único que normalmente tienes que editar está en CONFIG.
    ===================================================================== */
 const CONFIG = {
-  version: "1.9.4",
+  version: "1.9.5",
   canal: "beta educativa",
 
   // URL del ZIP de la versión beta educativa.
-  descargaWindows: "https://github.com/css40/download-vsmoon/releases/download/V1.9.4/Vsmoon-V1.9.4.zip",
+  descargaWindows: "https://github.com/css40/download-vsmoon/releases/download/V1.9.5/Vmoon-V1.9.5.zip",
 
   // Tus datos (déjalos vacíos "" para ocultar el botón)
   dev: {
@@ -137,7 +137,7 @@ function pasos() {
   items.forEach((p, i) => {
     const li = document.createElement("li");
     li.innerHTML = `<button type="button"><span>${p.dataset.titulo}</span></button>`;
-    li.firstChild.setAttribute("aria-label", `Paso ${i + 1}: ${p.dataset.titulo}`);
+    li.firstChild.setAttribute("aria-label", `Paso ${p.querySelector(".num").textContent}: ${p.dataset.titulo}`);
     li.firstChild.addEventListener("click", () => ir(i));
     lista.appendChild(li);
   });
