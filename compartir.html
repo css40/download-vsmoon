@@ -27,5 +27,10 @@
     <div class="marco">PON A<br>MR. PIXEL</div>
     <img src="img/l.png" alt="" onerror="this.remove()">
   </div>
-  <script>document.querySelector('.foto img').addEventListener('load',()=>document.querySelector('.marco').remove())</script>
+  <script>
+    const imagen = document.querySelector('.foto img');
+    const marco = document.querySelector('.marco');
+    if (imagen.complete && imagen.naturalWidth) marco.remove();
+    else imagen.addEventListener('load', () => marco.remove(), { once: true });
+  </script>
 </body></html>
